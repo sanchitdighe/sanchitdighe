@@ -1,5 +1,5 @@
 # 💫 About Me:
-Web Designer | Engineering | Constantly learning and coding.
+AWS Cloud | Engineering | Constantly learning and coding.
 
 
 ## 🌐 Socials:
